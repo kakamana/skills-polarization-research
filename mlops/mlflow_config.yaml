@@ -1,0 +1,8 @@
+experiment_name: "skills_polarization_atalay_2018_replication"
+tracking_uri: "./mlruns"
+artifact_location: "./mlruns/artifacts"
+tags:
+  portfolio: "asad-mads"
+  category: "18_societal_planetary"
+  project_id: "122"
+  paper_doi: "10.1126/sciadv.aao6030"
